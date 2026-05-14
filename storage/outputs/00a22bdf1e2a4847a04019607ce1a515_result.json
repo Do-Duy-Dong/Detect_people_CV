@@ -1,0 +1,15 @@
+{
+  "total_in": 0,
+  "total_out": 7,
+  "current_people": -7,
+  "source": "D:\\CodeWeb\\DetectPerson\\storage\\uploads\\00a22bdf1e2a4847a04019607ce1a515.mp4",
+  "output_video": "D:\\CodeWeb\\DetectPerson\\storage\\outputs\\00a22bdf1e2a4847a04019607ce1a515_result.mp4",
+  "line_start": [
+    0,
+    216
+  ],
+  "line_end": [
+    768,
+    216
+  ]
+}

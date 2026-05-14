@@ -1,0 +1,5 @@
+._pycache_/
+.idea/
+.venv/
+.vscode/
+/frontend/node_modules/
